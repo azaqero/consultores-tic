@@ -23,6 +23,7 @@ const strings = {
     selectedWork: 'Selected Work',
     skills: 'Technical Skills',
     experience: 'Experience',
+    education: 'Education',
     otherWork: 'Other Work',
     languages: 'Languages and Availability',
     updatedLabel: 'Last updated',
@@ -35,6 +36,7 @@ const strings = {
     selectedWork: 'Trabajos seleccionados',
     skills: 'Competencias técnicas',
     experience: 'Experiencia',
+    education: 'Educación',
     otherWork: 'Otros trabajos',
     languages: 'Idiomas y disponibilidad',
     updatedLabel: 'Última actualización:',
@@ -43,12 +45,12 @@ const strings = {
 
 const meta = {
   en: {
-    title: `CV — ${identity.displayName}, Senior Software Engineer`,
+    title: `CV — ${identity.displayName}, Senior Backend Engineer`,
     description:
       'Curriculum vitae: backend engineering, APIs, queued processing and AWS infrastructure since 2008.',
   },
   es: {
-    title: `CV — ${identity.displayName}, Ingeniero de Software Senior`,
+    title: `CV — ${identity.displayName}, Ingeniero Backend Senior`,
     description:
       'Currículum: ingeniería backend, APIs, procesamiento por colas e infraestructura AWS desde 2008.',
   },
@@ -167,6 +169,18 @@ const contactLine = [
               ))
             }
           </div>
+        ))
+      }
+    </section>
+
+    <section class="cv__section">
+      <h2>{strings.education}</h2>
+      {
+        c.education.map((item) => (
+          <p class="cv__education">
+            <strong>{item.degree}</strong>
+            <span class="cv__detail"> — {item.institution}</span>
+          </p>
         ))
       }
     </section>

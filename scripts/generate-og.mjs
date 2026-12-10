@@ -32,13 +32,13 @@ const cards = [
   {
     lang: 'en',
     output: join(root, 'public', 'og-default.png'),
-    eyebrow: 'Senior Software Engineer',
+    eyebrow: 'Senior Backend Engineer',
     headline: 'I build backend systems that <em>hold up under real traffic</em>.',
   },
   {
     lang: 'es',
     output: join(root, 'public', 'og-es.png'),
-    eyebrow: 'Ingeniero de Software Senior',
+    eyebrow: 'Ingeniero Backend Senior',
     headline: 'Construyo sistemas backend que <em>soportan tráfico real</em>.',
   },
 ];

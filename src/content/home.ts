@@ -46,7 +46,7 @@ export interface HomeContent {
 
 export const home: Record<Lang, HomeContent> = {
   en: {
-    eyebrow: 'Senior Software Engineer · Backend & Distributed Systems',
+    eyebrow: 'Senior Backend Engineer · APIs & Distributed Systems',
     headline: 'I build backend systems that hold up under real traffic.',
     lede: 'Since 2008, designing APIs, queues and infrastructure for production systems — and I measure what I claim.',
     intro:
@@ -119,7 +119,7 @@ export const home: Record<Lang, HomeContent> = {
   },
 
   es: {
-    eyebrow: 'Ingeniero de Software Senior · Backend y Sistemas Distribuidos',
+    eyebrow: 'Ingeniero Backend Senior · APIs y Sistemas Distribuidos',
     headline: 'Construyo sistemas backend que soportan tráfico real.',
     lede: 'Desde 2008, diseñando APIs, colas e infraestructura para sistemas en producción — y mido lo que afirmo.',
     intro:

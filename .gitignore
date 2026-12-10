@@ -15,6 +15,9 @@ dist/
 # Private strategy documents — never published
 docs-base/
 
+# Job applications — personal documents (CV, DNI, cover letters), never published
+applications/
+
 # Editor and OS
 .vscode/
 .idea/

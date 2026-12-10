@@ -47,6 +47,7 @@ export interface CvContent {
   selectedWork: Array<{ title: string; body: string }>;
   skills: Array<{ label: string; items: string }>;
   experience: CvJob[];
+  education: Array<{ degree: string; institution: string }>;
   otherWork: string[];
   languages: string[];
 }
@@ -54,8 +55,8 @@ export interface CvContent {
 export const cv: Record<Lang, CvContent> = {
   en: {
     name: identity.displayName,
-    title: 'Senior Software Engineer | Backend Products, APIs & AI-Assisted Development',
-    lastUpdated: '2026-11',
+    title: 'Senior Backend Engineer | Node.js · TypeScript · PHP · AWS',
+    lastUpdated: '2026-12',
     contact: {
       location: 'Lambayeque, Peru (GMT-5)',
       email: identity.publicEmail,
@@ -69,7 +70,7 @@ export const cv: Record<Lang, CvContent> = {
     selectedWork: [
       {
         title: 'High-burst lead ingestion with self-provisioning infrastructure',
-        body: 'Migrated a native PHP lead engine to AWS Lambda and API Gateway, then rebuilt it in TypeScript with BullMQ and Redis Cluster (2025). Each inbound request fans out to multiple outbound POSTs to third-party buyers, so capacity is bound by outbound concurrency, not request rate. Built a controller that watches live concurrency and provisions ephemeral t4g.small workers ahead of demand — instance boot takes 1–2 minutes, so the trigger threshold was calibrated empirically. Validated under automated load testing: ~10k inbound requests over ~4 minutes, scaling to ~30 instances (hard-capped at 50) with ~300 outbound workers each, measured via CloudWatch, Bull Board and PgBouncer.',
+        body:           'Migrated a native PHP lead engine to AWS Lambda and API Gateway, then rebuilt it in TypeScript with BullMQ and Redis Cluster (2025) using Claude Code, Aider, Cline and OpenCode. Each inbound request fans out to multiple outbound POSTs to third-party buyers, so capacity is bound by outbound concurrency, not request rate. Built a controller that watches live concurrency and provisions ephemeral t4g.small workers ahead of demand — instance boot takes 1–2 minutes, so the trigger threshold was calibrated empirically. Validated under automated load testing: ~10k inbound requests over ~4 minutes, scaling to ~30 instances (hard-capped at 50) with ~300 outbound workers each, measured via CloudWatch, Bull Board and PgBouncer.',
       },
       {
         title: 'Full product ownership',
@@ -102,7 +103,7 @@ export const cv: Record<Lang, CvContent> = {
       {
         label: 'AI-assisted development',
         items:
-          'Spec-driven development, OpenCode, specialized agents, multi-model workflow selected by cost and quality',
+          'Claude Code (early versions), Aider, Cline, OpenCode, gentle-ai; spec-driven development with specialized agents, multi-model workflow selected by cost and quality',
       },
       {
         label: 'Also',
@@ -121,7 +122,7 @@ export const cv: Record<Lang, CvContent> = {
             name: 'ApiFuel.com',
             detail: 'High-traffic lead management system, 2012 — 2025',
             bullets: [
-              'Built in native PHP for performance (2012–2016), moved to AWS Lambda and API Gateway (2016–2020), and rebuilt in TypeScript with BullMQ and Redis Cluster (2025).',
+              'Built in native PHP for performance (2012–2016), moved to AWS Lambda and API Gateway (2016–2020), and rebuilt in TypeScript with BullMQ and Redis Cluster (2025), using Claude Code, Aider, Cline and OpenCode.',
               'Capacity is bound by outbound concurrency: each lead fans out to multiple third-party buyer APIs. Built a provisioning controller that scales an ephemeral EC2 fleet ahead of demand, since a new t4g.small takes 1–2 minutes to become ready.',
               'Load-tested with automated POST campaigns: ~10k inbound requests over ~4 minutes, reaching ~30 instances (hard cap 50) at ~300 outbound workers each, validated against CloudWatch, Bull Board and PgBouncer metrics.',
             ],
@@ -165,6 +166,13 @@ export const cv: Record<Lang, CvContent> = {
         ],
       },
     ],
+    education: [
+      {
+        degree:
+          'Computer and Information Engineer — professional title (2010); Bachelor in Computer and Information Engineering (2008)',
+        institution: 'Universidad Nacional Pedro Ruiz Gallo (UNPRG), Lambayeque, Peru',
+      },
+    ],
     otherWork: [
       'Current (2025 — present): hosting and WordPress support for a client, plus development of my own AI-assisted engineering workflow.',
       'WordPress multisite optimization for Immages Web Design Studio (U.S.): stabilized 30 sites on shared hosting with selective plugin loading, caching and bot filtering.',
@@ -178,8 +186,8 @@ export const cv: Record<Lang, CvContent> = {
 
   es: {
     name: identity.displayName,
-    title: 'Ingeniero de Software Senior | Productos Backend, APIs y Desarrollo Asistido por IA',
-    lastUpdated: '2026-11',
+    title: 'Ingeniero Backend Senior | Node.js · TypeScript · PHP · AWS',
+    lastUpdated: '2026-12',
     contact: {
       location: 'Lambayeque, Perú (GMT-5)',
       email: identity.publicEmail,
@@ -193,7 +201,7 @@ export const cv: Record<Lang, CvContent> = {
     selectedWork: [
       {
         title: 'Recepción de leads de alto volumen con infraestructura auto-provisionada',
-        body: 'Migré un motor de leads en PHP nativo a AWS Lambda y API Gateway, y después lo reconstruí en TypeScript con BullMQ y Redis Cluster (2025). Cada petición entrante se distribuye en múltiples POST salientes hacia APIs de compradores, así que la capacidad la define la concurrencia saliente, no la tasa de peticiones. Construí un controlador que observa la concurrencia en vivo y provisiona workers t4g.small efímeros por delante de la demanda — el arranque de una instancia tarda 1–2 minutos, así que el umbral se calibró empíricamente. Validado con pruebas de carga automatizadas: ~10k peticiones entrantes en ~4 minutos, escalando a ~30 instancias (tope duro de 50) con ~300 workers salientes cada una, medido con CloudWatch, Bull Board y PgBouncer.',
+        body:           'Migré un motor de leads en PHP nativo a AWS Lambda y API Gateway, y después lo reconstruí en TypeScript con BullMQ y Redis Cluster (2025), usando Claude Code, Aider, Cline y OpenCode. Cada petición entrante se distribuye en múltiples POST salientes hacia APIs de compradores, así que la capacidad la define la concurrencia saliente, no la tasa de peticiones. Construí un controlador que observa la concurrencia en vivo y provisiona workers t4g.small efímeros por delante de la demanda — el arranque de una instancia tarda 1–2 minutos, así que el umbral se calibró empíricamente. Validado con pruebas de carga automatizadas: ~10k peticiones entrantes en ~4 minutos, escalando a ~30 instancias (tope duro de 50) con ~300 workers salientes cada una, medido con CloudWatch, Bull Board y PgBouncer.',
       },
       {
         title: 'Producto completo de principio a fin',
@@ -226,7 +234,7 @@ export const cv: Record<Lang, CvContent> = {
       {
         label: 'Desarrollo asistido por IA',
         items:
-          'Desarrollo guiado por especificación, OpenCode, agentes especializados, flujo multi-modelo elegido por costo y calidad',
+          'Claude Code (versiones iniciales), Aider, Cline, OpenCode, gentle-ai; desarrollo guiado por especificación con agentes especializados, flujo multi-modelo elegido por costo y calidad',
       },
       {
         label: 'Además',
@@ -245,7 +253,7 @@ export const cv: Record<Lang, CvContent> = {
             name: 'ApiFuel.com',
             detail: 'Sistema de gestión de leads de alto tráfico, 2012 — 2025',
             bullets: [
-              'Construido en PHP nativo por rendimiento (2012–2016), migrado a AWS Lambda y API Gateway (2016–2020) y reconstruido en TypeScript con BullMQ y Redis Cluster (2025).',
+              'Construido en PHP nativo por rendimiento (2012–2016), migrado a AWS Lambda y API Gateway (2016–2020) y reconstruido en TypeScript con BullMQ y Redis Cluster (2025), usando Claude Code, Aider, Cline y OpenCode.',
               'La capacidad la define la concurrencia saliente: cada lead se distribuye a múltiples APIs de compradores. Construí un controlador de aprovisionamiento que escala una flota EC2 efímera por delante de la demanda, porque una t4g.small nueva tarda 1–2 minutos en estar lista.',
               'Probado con campañas automatizadas de POST: ~10k peticiones entrantes en ~4 minutos, alcanzando ~30 instancias (tope duro de 50) con ~300 workers salientes cada una, validado contra métricas de CloudWatch, Bull Board y PgBouncer.',
             ],
@@ -287,6 +295,13 @@ export const cv: Record<Lang, CvContent> = {
             ],
           },
         ],
+      },
+    ],
+    education: [
+      {
+        degree:
+          'Ingeniero en Computación e Informática — título profesional (2010); Bachiller en Computación e Informática (2008)',
+        institution: 'Universidad Nacional Pedro Ruiz Gallo (UNPRG), Lambayeque, Perú',
       },
     ],
     otherWork: [

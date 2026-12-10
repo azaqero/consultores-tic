@@ -78,7 +78,7 @@ console.log('\nHead tags');
 
   const esRes = await get(base + '/es/');
   check('og:image localized (es)', esRes.body.includes('/og-es.png'));
-  check('og:image:alt localized (es)', esRes.body.includes('Ingeniero de Software Senior, sistemas backend'));
+  check('og:image:alt localized (es)', esRes.body.includes('Ingeniero Backend Senior, APIs y sistemas distribuidos'));
   check('single h1', (body.match(/<h1/g) || []).length === 1);
 }
 
