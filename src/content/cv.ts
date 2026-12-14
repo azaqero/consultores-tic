@@ -98,7 +98,12 @@ export const cv: Record<Lang, CvContent> = {
       },
       {
         label: 'Frontend',
-        items: 'React, Next.js, JavaScript, Astro',
+        items: 'React, Next.js, JavaScript, Astro, Tailwind CSS, Bootstrap',
+      },
+      {
+        label: 'Testing',
+        items:
+          'Jest (unit and integration tests); integration testing across multiple third-party APIs',
       },
       {
         label: 'AI-assisted development',
@@ -123,6 +128,7 @@ export const cv: Record<Lang, CvContent> = {
             detail: 'High-traffic lead management system, 2012 — 2025',
             bullets: [
               'Built in native PHP for performance (2012–2016), moved to AWS Lambda and API Gateway (2016–2020), and rebuilt in TypeScript with BullMQ and Redis Cluster (2025), using Claude Code, Aider, Cline and OpenCode.',
+              'Covered the TypeScript rebuild with unit and integration tests using Jest.',
               'Capacity is bound by outbound concurrency: each lead fans out to multiple third-party buyer APIs. Built a provisioning controller that scales an ephemeral EC2 fleet ahead of demand, since a new t4g.small takes 1–2 minutes to become ready.',
               'Load-tested with automated POST campaigns: ~10k inbound requests over ~4 minutes, reaching ~30 instances (hard cap 50) at ~300 outbound workers each, validated against CloudWatch, Bull Board and PgBouncer metrics.',
             ],
@@ -229,7 +235,12 @@ export const cv: Record<Lang, CvContent> = {
       },
       {
         label: 'Frontend',
-        items: 'React, Next.js, JavaScript, Astro',
+        items: 'React, Next.js, JavaScript, Astro, Tailwind CSS, Bootstrap',
+      },
+      {
+        label: 'Pruebas',
+        items:
+          'Jest (pruebas unitarias y de integración); pruebas de integración entre múltiples APIs de terceros',
       },
       {
         label: 'Desarrollo asistido por IA',
@@ -254,6 +265,7 @@ export const cv: Record<Lang, CvContent> = {
             detail: 'Sistema de gestión de leads de alto tráfico, 2012 — 2025',
             bullets: [
               'Construido en PHP nativo por rendimiento (2012–2016), migrado a AWS Lambda y API Gateway (2016–2020) y reconstruido en TypeScript con BullMQ y Redis Cluster (2025), usando Claude Code, Aider, Cline y OpenCode.',
+              'Cubrí la reconstrucción en TypeScript con pruebas unitarias y de integración usando Jest.',
               'La capacidad la define la concurrencia saliente: cada lead se distribuye a múltiples APIs de compradores. Construí un controlador de aprovisionamiento que escala una flota EC2 efímera por delante de la demanda, porque una t4g.small nueva tarda 1–2 minutos en estar lista.',
               'Probado con campañas automatizadas de POST: ~10k peticiones entrantes en ~4 minutos, alcanzando ~30 instancias (tope duro de 50) con ~300 workers salientes cada una, validado contra métricas de CloudWatch, Bull Board y PgBouncer.',
             ],
